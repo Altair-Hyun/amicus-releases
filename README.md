@@ -43,6 +43,14 @@ Amicus의 셸 도구는 Windows에서 Git Bash로 Unix 명령(`cat`·`grep`·`se
 ## 패치노트
 
 <!-- AUTO-APPEND: 태그 push마다 이 줄 바로 아래에 최신 릴리스 섹션이 추가됩니다. -->
+### v1.9.42 — 2026-12-01
+
+**변경**
+- AI 가 실행하는 명령(셸, PowerShell, Python)과 내장 터미널이 Amicus Python 환경을 기본으로 씁니다. 스크립트 안에서 부르는 python·pip 도 같은 환경입니다.
+- CLI 실행 환경을 읽지 못하면 설정의 CLI 실행 환경 화면에 그 사실과 이유를 알리고, AI 가 명령을 찾지 못한 결과에도 한 줄 안내를 붙입니다.
+**수정**
+- 회사 정책으로 PowerShell 실행이 막힌 Windows 에서도, PC 에 설치된 CLI(aws, kubectl 등)를 AI 가 찾아 실행합니다. 앱을 켠 뒤 새로 설치하거나 등록한 CLI 도 찾습니다.
+
 ### v1.9.41 — 2026-12-01
 
 **수정**
