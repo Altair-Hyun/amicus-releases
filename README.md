@@ -43,6 +43,11 @@ Amicus의 셸 도구는 Windows에서 Git Bash로 Unix 명령(`cat`·`grep`·`se
 ## 패치노트
 
 <!-- AUTO-APPEND: 태그 push마다 이 줄 바로 아래에 최신 릴리스 섹션이 추가됩니다. -->
+### v1.9.50-smoke.2 — 2026-12-08
+
+**변경**
+- AI가 쓴 스크립트가 필요할 때 자동으로 설치할 수 있는 Python 라이브러리를 늘렸습니다. 테스트 실행, HTTP 요청, PDF·Word·PowerPoint·Excel 파일, 날짜·시간대, 통계용 라이브러리가 추가됐습니다.
+
 ### v1.9.50-smoke.1 — 2026-12-08
 
 **추가**
