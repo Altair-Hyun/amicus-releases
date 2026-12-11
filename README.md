@@ -16,6 +16,26 @@
 
 ---
 
+## AWS MSP AI Hackathon — backup test build (for judges)
+
+The primary way to test is the hosted environment in the Devpost testing instructions (browser only, no install, no AWS account). Use this build only if that environment is unavailable.
+
+1. **Download** the hackathon build from [v1.9.50-smoke.6](https://github.com/Altair-Hyun/amicus-releases/releases/tag/v1.9.50-smoke.6):
+   macOS `Amicus-1.9.50-smoke.6-universal.dmg` · Windows `Amicus-Setup-1.9.50-smoke.6.exe`
+2. **Prerequisites**
+   - Python 3.11 or later on `PATH` (Windows: `winget install Python.Python.3.12`, or python.org with "Add python.exe to PATH"; macOS: `brew install python@3.12`).
+   - Windows: [Git for Windows](https://gitforwindows.org/) (Git Bash).
+   - Internet access on first launch: the Python backend installs its packages from PyPI into `~/.amicus` automatically.
+3. **macOS only** — the app is unsigned: `xattr -cr /Applications/Amicus.app`
+4. **Launch Amicus.** The first launch sets up the Python runtime and takes a few minutes.
+5. **English UI:** Settings (gear icon, bottom-left) → General → Language → English.
+6. **Connect Amazon Bedrock:** Settings → AI Providers → Amazon Bedrock → AWS Credentials. Pick a profile from `~/.aws` or enter an Access Key ID / Secret Access Key, choose the region, **Save**, then **Use as Default**.
+   The IAM identity needs `bedrock:InvokeModel`, `bedrock:InvokeModelWithResponseStream` and `bedrock:ListInferenceProfiles` for `global.anthropic.claude-sonnet-4-6` (default model).
+7. **Execution mode:** set the mode button next to the send button to **Bypass**, so the agent runs its tools end to end.
+8. **Try it** in the chat panel, for example: *"Create a folder with a small Helm chart for an nginx Deployment, run helm lint, and show me the result."*
+
+---
+
 ## 시작하기 (사전 작업)
 
 ### macOS — 서명 안 된 앱 실행
